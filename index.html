@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flappy — Canvas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1 class="brand">🐤 Flappy — <span>Canvas</span></h1>
+
+    <div class="hud">
+      <div>Điểm: <span id="score">0</span></div>
+      <div>Kỷ lục: <span id="best">0</span></div>
+      <button id="btn-sound" class="chip" title="Âm thanh">🔊</button>
+    </div>
+
+    <div class="stage">
+      <canvas id="game" width="480" height="720"></canvas>
+
+      <!-- Overlay -->
+      <div id="overlay" class="overlay">
+        <div id="panel-start" class="panel">
+          <h2>Bắt đầu</h2>
+          <div class="modes">
+            <label><input type="radio" name="mode" value="easy" checked /> Dễ</label>
+            <label><input type="radio" name="mode" value="normal" /> Thường</label>
+            <label><input type="radio" name="mode" value="hard" /> Khó</label>
+          </div>
+          <button id="btn-play" class="primary">▶ Chơi</button>
+          <p class="hint">Bấm/nhấn phím Space hoặc click/tap để bay lên</p>
+        </div>
+
+        <div id="panel-pause" class="panel hidden">
+          <h2>Tạm dừng</h2>
+          <button id="btn-resume" class="primary">⏯ Tiếp tục</button>
+        </div>
+
+        <div id="panel-over" class="panel hidden">
+          <h2>Thua rồi!</h2>
+          <div class="scoreline">Điểm: <b id="final-score">0</b></div>
+          <button id="btn-restart" class="primary">🔄 Chơi lại</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Nút di động -->
+    <div class="touch">
+      <button id="btn-flap">TUNG CÁNH</button>
+    </div>
+
+    <p class="help">Phím: Space — bay / tạm dừng • R — chơi lại</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
